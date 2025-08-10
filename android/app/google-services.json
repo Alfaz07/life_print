@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413644482836",
+    "project_id": "life-print-c86f4",
+    "storage_bucket": "life-print-c86f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413644482836:android:86cf6fcbb11109e672fa01",
+        "android_client_info": {
+          "package_name": "com.example.life_print"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbD_tagOR7t05VMI-cAN9oktZpjGpj3Ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
